@@ -1,0 +1,42 @@
+ <!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+ <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/593998263944" class="whatsapp-button" target="_blank" title="Chatea con nosotros">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+<div id="navbar-container"></div>
+<script>
+  fetch('navbar.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('navbar-container').innerHTML = data;
+    });
+    
+</script>
+<section id="ubicacion" class="container my-5">
+  <h2 class="text-center fw-bold text-orange mb-4">Encuentra tu Economía más cercana</h2>
+  <p class="text-center mb-4">Estamos cerca de ti con los precios más bajos todos los días.</p>
+  <div class="d-flex justify-content-center">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d997.7744180136797!2d-78.40173695582679!3d-0.10525071887760985!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d58fc27365fe35%3A0x6f7fe4777682f336!2sBodega%20LA%20ECONOM%C3%8DA!5e0!3m2!1ses!2sec!4v1692892800000!5m2!1ses!2sec"
+      width="100%" height="300" style="border:0;" allowfullscreen=""
+      loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <div id="footer-container"></div>
+  <script>
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>

@@ -1,0 +1,287 @@
+/* ======= ESTILOS GENERALES ======= */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+  margin: 0;
+  padding-top: 90px; /* espacio para navbar fijo */
+}
+
+.text-orange {
+  color: #f97300;
+}
+
+.btn-orange {
+  background-color: #f97300;
+  color: white;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #e86300;
+}
+
+/* ======= NAVBAR ======= */
+.bg-orange {
+  background-color: #f97300 !important;
+  color: white;
+}
+
+.navbar {
+  height: 90px;
+  z-index: 1050;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.navbar .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar-brand img {
+  height: 70px;
+}
+
+.nav-link {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  font-size: 1.1rem;
+  color: white !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,0.9)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ======= BANNER PORTADA ======= */
+.banner-portada {
+  width: 100%;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 75vh;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ======= CARRUSEL ======= */
+.carrusel-banner {
+  max-width: 1200px;
+  
+  width: 100%;
+  max-height: 575px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* ======= CATEGORÍAS SCROLLABLE ======= */
+.categoria-scroll-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+#categorias-scroll {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.cat-link {
+  flex: 0 0 auto;
+  width: 130px;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.cat-icon {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  font-size: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.75rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.cat-icon:hover {
+  transform: scale(1.1);
+}
+
+@media (min-width: 992px) {
+  .cat-icon {
+    width: 150px;
+    height: 150px;
+    font-size: 3.5rem;
+  }
+}
+
+.bg-cambio {
+  background-color: #007BFF !important;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link {
+  position: relative;
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: black; /* Cambia el texto a negro */
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: black; /* Línea negra */
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%; /* Línea se extiende al pasar el cursor */
+}
+.nav-link {
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: black !important; /* fuerza el color negro al hacer hover */
+}
+
+.banner-overlay {
+  position: relative;
+  width: 100%;
+  height: 80%;
+}
+
+.banner-img {
+  width: 100%;
+  max-height: 600px;
+  height: auto;
+  display: block;
+}
+
+/* Difuminado naranja que no modifica la imagen */
+.naranja-difuminado {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%; /* Ajusta según el ancho deseado */
+  height: 100%;
+  background: linear-gradient(to right, rgba(255,122,0,0.95) 0%, rgba(255,122,0,0.6) 60%, rgba(255,122,0,0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Texto dentro del área difuminada */
+.texto-banner {
+  position: absolute;
+  top: 50%;
+  left: 4rem;
+  transform: translateY(-50%);
+  color: white;
+  font-size: clamp(1.2rem, 4vw, 2.5rem);
+  font-weight: bold;
+  max-width: 200px;
+  line-height: 1.2;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  z-index: 3;
+}
+/*pasar el cursor crezca la imagen*/
+.producto-icon img {
+  transition: transform 0.3s ease !important;
+}
+
+.producto-icon:hover img {
+  transform: scale(1.1) !important;
+}
+
+
+  #footer-container {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #ccc;
+    background-color: #f8f9fa;
+  }
+
+/* Estilos para el botón flotante */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-button img {
+  width: 30px;
+  height: 30px;
+}
+/* Estilos para el footer negro con íconos blancos */
+.footer-social {
+  background-color: #000;
+  padding: 30px 0;
+  text-align: center;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-social p {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  color: #fff;
+  font-size: 24px;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 2px solid #fff;
+  text-align: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.1);
+}

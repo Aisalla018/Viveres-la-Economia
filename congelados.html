@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Somos - Víveres la Economía</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/593998263944" class="whatsapp-button" target="_blank" title="Chatea con nosotros">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+
+</head>
+<body>
+      <!-- NAVBAR -->
+  <div id="navbar-container"></div>
+  <script>
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+      });
+  </script>
+
+
+ <!-- Leches -->
+  <h1 class="text-center"> Congelados.</h1>
+
+<!-- Botón Volver -->
+<div class="container mt-4 text-start">
+  <a href="productos.html" class="btn fw-bold text-orange">← Volver</a>
+</div>
+
+<!-- Buscador centrado -->
+<div class="container mt-3 text-center">
+  <input id="buscador-congelados" type="search" class="form-control w-75 mx-auto" placeholder="Buscar en Congelados..." />
+</div>
+
+<div class="container mt-4">
+  <div class="row justify-content-center">
+<!-- Camarón grande -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/camaron.png" alt="Carne Molida" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Camarón grande</h6>
+    <p class="producto-detalles mb-1">Del Muelle</p>
+    <p class="producto-detalles mb-1">454g</p>
+    <p class="producto-precio mb-0">$3.99</p>
+    <p class="producto-subprecio">($0.88 / 100g)</p>
+  </div>
+</div>
+
+<!-- Carne molida congelada -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFE6D1; width:180px; height:180px; font-size:3rem;">
+        <img src="congelados/molida.png" alt="Carne Molida" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Carne molida</h6>
+    <p class="producto-detalles mb-1">Pronaca</p>
+    <p class="producto-detalles mb-1">500g aprox.</p>
+    <p class="producto-precio mb-0">$2.19</p>
+    <p class="producto-subprecio">($0.44 / 100g)</p>
+  </div>
+</div>
+
+<!-- Chorizo parrillero -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/chorizo-parrillero.png" alt="Carne Molida" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+    <p class="producto-detalles mb-1">Juris</p>
+    <p class="producto-detalles mb-1">300g</p>
+    <p class="producto-precio mb-0">$2.15</p>
+    <p class="producto-subprecio">($0.72 / 100g)</p>
+  </div>
+</div>
+
+<!-- Helado de chocolate -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E9D1FF; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/chicharron.png" alt="Chicharron" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Chicharron</h6>
+    <p class="producto-detalles mb-1">Plumrose</p>
+    <p class="producto-detalles mb-1">900ml</p>
+    <p class="producto-precio mb-0">$2.39</p>
+    <p class="producto-subprecio">($0.27 / 100ml)</p>
+  </div>
+</div>
+
+<!-- Filete de corvina -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1FFD8; width:180px; height:180px; font-size:3rem;">
+          <img src="congelados/corvina.png" alt="Corvina" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>  
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Filete de corvina</h6>
+    <p class="producto-detalles mb-1">Mr.Fish</p>
+    <p class="producto-detalles mb-1">500g</p>
+    <p class="producto-precio mb-0">$4.20</p>
+    <p class="producto-subprecio">Sin espinas, listo para cocinar</p>
+  </div>
+</div>
+
+<!-- Hamburguesas de res congeladas -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/hamburguesa-juris.png" alt="hamburguesa-juris" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Hamburguesas de Res</h6>
+    <p class="producto-detalles mb-1">Santo Corte</p>
+    <p class="producto-detalles mb-1">4 unidades</p>
+    <p class="producto-precio mb-0">$3.60</p>
+    <p class="producto-subprecio">Listas para la parrilla</p>
+  </div>
+</div>
+
+<!-- Salchichas tipo Viena -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E0ECFF; width:180px; height:180px; font-size:3rem;">
+            <img src="congelados/salchicha-juris.png" alt="Salchicha vienesa" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Salchichas Vienesa</h6>
+    <p class="producto-detalles mb-1">La Europea</p>
+    <p class="producto-detalles mb-1">250g</p>
+    <p class="producto-precio mb-0">$1.80</p>
+    <p class="producto-subprecio">Suaves y sabrosas</p>
+  </div>
+</div>
+
+<!-- Helado de vainilla con chocolate -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+            <img src="congelados/jamon.png" alt="Jamon" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Jamon</h6>
+    <p class="producto-detalles mb-1">Plumrose</p>
+    <p class="producto-detalles mb-1">900ml</p>
+    <p class="producto-precio mb-0">$2.49</p>
+    <p class="producto-subprecio">Doble sabor clásico</p>
+  </div>
+</div>
+<!-- Nuggets de pollo Mr. Pollo -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFE6D1; width:180px; height:180px; font-size:3rem;">
+        <img src="congelados/nuggets.png" alt="Nuggets" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Nuggets de pollo</h6>
+    <p class="producto-detalles mb-1">Mr. Pollo</p>
+    <p class="producto-detalles mb-1">400g</p>
+    <p class="producto-precio mb-0">$3.20</p>
+    <p class="producto-subprecio">Empanizados y listos para freír</p>
+  </div>
+</div>
+
+<!-- Croquetas de pescado Mr. Fish -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+            <img src="congelados/carne-chancho.png" alt="Carne de chancho" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Carne de Chancho</h6>
+    <p class="producto-detalles mb-1">Mr. chancho</p>
+    <p class="producto-detalles mb-1">300g</p>
+    <p class="producto-precio mb-0">$2.85</p>
+    <p class="producto-subprecio">Crujientes y sabrosas</p>
+  </div>
+</div>
+
+<!-- Hamburguesas de cerdo Mr. Chancho -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/costillas.png" alt="costillas" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Costillas</h6>
+    <p class="producto-detalles mb-1">Mr. Chancho</p>
+    <p class="producto-detalles mb-1">4 unidades</p>
+    <p class="producto-precio mb-0">$3.40</p>
+    <p class="producto-subprecio">Sazonadas y congeladas</p>
+  </div>
+</div>
+
+<!-- Salchichas Viena Plumrose -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E9D1FF; width:180px; height:180px; font-size:3rem;">
+            <img src="congelados/salchicha-plumrose.png" alt="salchicha" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Salchichas Plumeose</h6>
+    <p class="producto-detalles mb-1">Plumrose</p>
+    <p class="producto-detalles mb-1">250g</p>
+    <p class="producto-precio mb-0">$1.95</p>
+    <p class="producto-subprecio">Tradicionales y suaves</p>
+  </div>
+</div>
+
+
+
+  </div>
+</div>
+
+
+
+
+
+
+  <!-- Paginación -->
+<div id="paginacion" class="text-center mt-4"></div>
+
+
+  <!-- FOOTER -->
+  <br />
+  <div id="footer-container"></div>
+  <script>
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>
+
+
+  <!-- Buscador funcional -->
+  <script>
+    document.getElementById('buscador-bebidas').addEventListener('input', function () {
+      const filtro = this.value.toLowerCase();
+      const productos = document.querySelectorAll('.producto-card');
+
+      productos.forEach(producto => {
+        const texto = producto.innerText.toLowerCase();
+        producto.parentElement.style.display = texto.includes(filtro) ? 'block' : 'none';
+      });
+    });
+  </script>
+
+  <!-- Paginación funcional -->
+<script>
+  const productos = document.querySelectorAll('.producto-card');
+  const productosPorPagina = 12;
+  const paginacion = document.getElementById('paginacion');
+
+  let paginaActual = 1;
+  const totalPaginas = Math.ceil(productos.length / productosPorPagina);
+
+  function mostrarPagina(pagina) {
+    productos.forEach((producto, index) => {
+      producto.style.display = (index >= (pagina - 1) * productosPorPagina && index < pagina * productosPorPagina) ? 'block' : 'none';
+    });
+  }
+
+  function generarBotones() {
+    paginacion.innerHTML = '';
+    for (let i = 1; i <= totalPaginas; i++) {
+      const btn = document.createElement('button');
+      btn.textContent = i;
+      btn.className = 'btn btn-sm btn-outline-dark mx-1';
+      btn.onclick = () => {
+        paginaActual = i;
+        mostrarPagina(paginaActual);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      paginacion.appendChild(btn);
+    }
+  }
+
+  mostrarPagina(paginaActual);
+  generarBotones();
+  
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Víveres la Economía</title>
+
+  <!-- Bootstrap y Swiper -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/593998263944" class="whatsapp-button" target="_blank" title="Chatea con nosotros">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+</head>
+
+<body>
+
+
+  <!-- NAVBAR -->
+  <div id="navbar-container"></div>
+  <script>
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+      });
+  </script>
+
+  
+  <!-- CARRUSEL PRINCIPAL -->
+  <section class="container mt-5 text-center">  
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="img/viveres0.jpg" class="carrusel-banner" alt="Productos 1" /></div>
+        <div class="swiper-slide"><img src="img/viveres00.jpg" class="carrusel-banner" alt="Productos 2" /></div>
+        <div class="swiper-slide"><img src="img/viveres0000.jpg" class="carrusel-banner" alt="Productos 3" /></div>
+        <div class="swiper-slide"><img src="img/viveres000.jpg" class="carrusel-banner" alt="Productos 2" /></div>
+        <div class="swiper-slide"><img src="img/viveres00000.jpg" class="carrusel-banner" alt="Productos 2" /></div>
+
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </section>
+  <main>
+
+  <!-- PRODUCTOS DESTACADOS -->
+  <section class="container my-5">
+    <h1 class="fw-bold text-orange text-center mb-4">Descuentos todos los días</h1> <br>
+    <div class="position-relative">
+    <div id="productos-scroll" class="d-flex flex-nowrap overflow-auto gap-4 px-2">
+        <!-- 15 productos copiados aquí -->
+         <div class="text-center flex-shrink-0" style="width:220px; scroll-snap-align:center;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#C2E5FF; width:180px; height:180px; font-size:3rem;">
+          <img src="abarrotes/pulpmanzana.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Jugo Pule 1L</h6>
+        <p class="text-decoration-line-through">$1.15</p><p>$0.99</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#E9D1FF; width:180px; height:180px; ">
+          <img src="abarrotes/mayonesamaggi.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Mayonesa Maggi 200g</h6>
+        <p>$0.95</p></div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFD1D1; width:180px; height:180px; font-size:3rem;">
+          <img src="abarrotes/nutella.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Nutella 200g</h6>
+        <p class="text-decoration-line-through">$2.25</p><p>$1.99</p>
+      </div>
+
+      <div class="text-center flex-shrink-0" style="width:220px;">
+     <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto overflow-hidden" style="background:#FFF8E0; width:180px; height:180px;">
+     <img src="abarrotes/aceitefavorita.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+     <h6 class="mt-3 text-orange fw-bold">Aceite vegetal 1L</h6>
+     <p>$2.50</p></div>
+
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#E6FFE6; width:180px; height:180px; font-size:3rem;">
+          <img src="abarrotes/arrobarico.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Arroba de Arroz Rico</h6>
+        <p>$1.80</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#E0ECFF; width:180px; height:180px;" >
+        <img src="lacteos/vita.png" alt="Leche Vita" style="width:100%; height:100%; object-fit:cover;"> </div>
+        <h6 class="mt-3 text-orange fw-bold">Leche Vita 1L</h6>
+        <p>$0.95</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#DFF6FF; width:180px; height:180px; "> 
+          <img src="abarrotes/atunreal.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Atún real 1350g</h6>
+        <p>$1.10</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFE0F0; width:180px; height:180px; font-size:3rem;"><img src="panaderia/integralbimbo.png" alt="Aceite vegetal" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Pan integral 450g</h6>
+        <p>$1.25</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#F0FFF0; width:180px; height:180px;"> <img src="abarrotes/manicho.png" alt="manicho" style="width:100%; height:100%; object-fit:cover;"></div>
+        <h6 class="mt-3 text-orange fw-bold">Chocolate Manicho</h6>
+        <p>$1.40</p>
+      </div>
+      <div class="text-center flex-shrink-0" style="width:220px;">
+  <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFE7D6; width:180px; height:180px;">
+  <img src="congelados/molida.png" alt="Carne molida" style="width:80%; height:80%; object-fit:cover;"></div>
+  <h6 class="mt-3 text-orange fw-bold">Carne molida 500g</h6>
+  <p>$3.80</p>
+ </div>
+
+ <div class="text-center flex-shrink-0" style="width:220px;">
+  <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#EAF4FF; width:180px; height:180px; font-size:3rem;">
+  <img src="abarrotes/cubeta.png" alt="Carne molida" style="width:80%; height:80%; object-fit:cover;"></div>
+  <h6 class="mt-3 text-orange fw-bold">Huevos frescos (12u)</h6>
+  <p>$2.30</p>
+</div>
+
+<div class="text-center flex-shrink-0" style="width:220px;">
+  <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFF2E0; width:180px; height:180px; font-size:3rem;">
+    <img src="abarrotes/mantequilla.png" alt="mantequilla" style="width:100%; height:100%; object-fit:cover;"></div>
+  <h6 class="mt-3 text-orange fw-bold">Mantequilla La favorita 240g</h6>
+  <p>$1.50</p>
+</div>
+
+<div class="text-center flex-shrink-0" style="width:220px;">
+  <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#F1E1FF; width:180px; height:180px; font-size:3rem;">
+    <img src="lacteos/queso.png" alt="Carne molida" style="width:80%; height:80%; object-fit:cover;"></div>
+
+  <h6 class="mt-3 text-orange fw-bold">Queso fresco 1L</h6>
+  <p>$1.95</p>
+ </div>
+
+ <div class="text-center flex-shrink-0" style="width:220px;">
+  <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFFAE1; width:180px; height:180px; font-size:3rem;">
+      <img src="abarrotes/spaguetti.png" alt="Carne molida" style="width:100%; height:100%; object-fit:cover;"></div>
+
+  <h6 class="mt-3 text-orange fw-bold">Spaguetti Amancay</h6>
+  <p>$0.85</p>
+ </div>
+
+        <!-- ... Pega aquí los 15 bloques de productos como ya hiciste -->
+      </div>
+
+      <!-- Flechas funcionales -->
+      <button id="flecha-izquierda" class="btn btn-orange rounded-circle position-absolute top-50 translate-middle-y shadow"
+        style="left: -16px; width: 40px; height: 40px; z-index: 10; display: none;" onclick="scrollProductosIzquierda()">⮜</button>
+      <button id="flecha-derecha" class="btn btn-orange rounded-circle position-absolute top-50 translate-middle-y shadow"
+        style="right: -16px; width: 40px; height: 40px; z-index: 10;" onclick="scrollProductos()">➤</button>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="productos.html" class="btn btn-orange px-4 py-2 shadow">Ver todas las categorías</a>
+    </div>
+  </section>
+  <!-- BANNER CON BOTÓN ENCUÉNTRANOS -->
+<div style="display: flex; align-items: center;">
+  <img src="img/caja.png" alt="Cajero de Víveres La Economía"
+       style="width: 350px; height: 410px; object-fit: cover; border-radius: 50% 0 0 50%; background-color: white;" />
+
+  <div style="margin-left: 70px; font-family: 'Montserrat', sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+    <h1 style="margin: 0; font-weight: bold;">
+      <strong>Bienvenido a Víveres La Economía</strong>
+    </h1><br>
+    <p style="font-weight: bold; max-width: 800px;">
+      Tu tienda de confianza con productos ecuatorianos auténticos, donde formar parte de esta familia es ser parte de un ambiente cálido, confiable y lleno de oportunidades.
+    </p>
+  </div>
+</div>
+
+
+
+</div>
+<br>
+  <div class="position-relative">
+  <img src="img/economia.png" alt="Familia con víveres"
+       class="img-fluid w-100 rounded shadow"
+       style="height: auto; max-height: 80vh; object-fit: cover;" />
+
+  <div class="position-absolute bottom-0 start-0 mb-4 ms-4">
+    <a href="encuentranos.html" class="btn btn-orange px-4 py-2 shadow">Encuéntranos</a>
+  </div>
+  </div>
+
+
+
+
+
+</main>
+
+
+  <!-- FOOTER -->
+  <div id="footer-container"></div>
+  <script>
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Swiper -->
+  <script>
+    const swiper = new Swiper('.mySwiper', {
+      loop: true,
+      grabCursor: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      }
+    });
+  </script>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>

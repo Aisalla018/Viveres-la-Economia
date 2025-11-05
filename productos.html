@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productos - Víveres la Economía</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Tu estilo personalizado -->
+  <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/593998263944" class="whatsapp-button" target="_blank" title="Chatea con nosotros">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+</head>
+
+<body>
+
+  <!-- NAVBAR cargado dinámicamente -->
+  <div id="navbar-container"></div>
+  <script>
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Banner de ancho completo y altura controlada -->
+<section class="banner-portada">
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="banner-overlay">
+          <img src="img/viveres00000.jpg" alt="Promoción destacada" class="banner-img">
+          <div class="naranja-difuminado"></div>
+          <div class="texto-banner">Paga menos  y lleva más en  Viveres La Economía</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <br><br>
+
+<!-- Categorías -->
+<div class="categoria-scroll-wrapper">
+  <div id="categorias-scroll" class="d-flex gap-4">
+    
+    <a href="abarrotes.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#FAD6A5;">🧺</div>
+      <p class="fw-bold mt-2 text-center mb-0">Abarrotes</p>
+    </a>
+
+    <a href="lacteos.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#E0ECFF;">🥛</div>
+      
+      <p class="fw-bold mt-2 text-center mb-0">Lácteos</p>
+    </a>
+
+    <a href="panaderia.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#FFE4CC;">🍞</div>
+      <p class="fw-bold mt-2 text-center mb-0">Panadería</p>
+    </a>
+
+    <a href="bebidas.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#D9F6F2;">🍹</div>
+      <p class="fw-bold mt-2 text-center mb-0">Bebidas</p>
+    </a>
+
+    <a href="aseo.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#FFF2E0;">🧹</div>
+      <p class="fw-bold mt-2 text-center mb-0">Aseo</p>
+    </a>
+
+    <a href="congelados.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#F5D0FF;">❄️</div>
+      <p class="fw-bold mt-2 text-center mb-0">Congelados</p>
+    </a>
+
+    <a href="mascotas.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#F0FFF0;">🐾</div>
+      <p class="fw-bold mt-2 text-center mb-0">Mascotas</p>
+    </a>
+
+    <a href="snacks.html" class="cat-link text-decoration-none text-dark">
+      <div class="cat-icon" style="background:#FFD6E0;">🍬</div>
+      <p class="fw-bold mt-2 text-center mb-0">Snacks</p>
+    </a>
+
+  </div>
+</div>
+
+
+
+
+
+
+<!-- Buscador -->
+  <div class="container mt-3 text-center">
+  <input type="search" id="buscador-global" class="form-control" placeholder="Buscar productos...">
+</div>
+
+
+<div class="container mt-4">
+  <div class="row justify-content-center">
+    
+    <!-- Producto 1 -->
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#E0ECFF; width:180px; height:180px; font-size:3rem;">
+      <img src="aseo/papel.png" alt="Papel" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Papel higiénico</h6>
+    <p class="producto-detalles mb-1">Familia</p>
+    <p class="producto-detalles mb-1">4 rollos</p>
+    <p class="producto-precio mb-0">$2.10</p>
+    <p class="producto-subprecio">Doble hoja, suave</p>
+  </div>
+</div>
+
+
+    <!-- Producto 2 -->
+  <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        
+          <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">   
+      <img src="panaderia/cachito.png" alt="Pan de cachitos" style="width:140px; height:auto; object-fit:contain;" class="img-fluid mb-0 w-100">
+</div>
+        <h6 class="producto-nombre fw-bold mt-2 mb-1">Cachitos</h6>
+        <p class="producto-detalles mb-1">Tradicional</p>
+        <p class="producto-detalles mb-1">1 unidad</p>
+        <p class="producto-precio mb-0">$0.45</p>
+        <p class="producto-subprecio">Corteza crujiente</p>
+      </div>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+        
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFE2EC; width:180px; height:180px; font-size:3rem;">
+  <img src="lacteos/tonides.png" alt="Leche Deslactosada" class="img-fluid mb-2"> </div>
+          <h6 class="producto-nombre fw-bold mt-2 mb-1">Leche Deslactosada</h6>
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">1L</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($1.50 / L)</p>
+      
+    </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+        <!-- <img src="img/yogur-frutilla.jpg" alt="Yogur Frutilla" class="img-fluid mb-2"> -->
+       <div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFE2EC; width:180px; height:180px; font-size:3rem;">
+        <img src="lacteos/vitafru.png" alt="Yogur Frutilla" class="img-fluid mb-2"> </div>        
+       <h6 class="producto-nombre fw-bold mt-2 mb-1">Yogur Frutilla</h6>
+        <p class="producto-detalles mb-1">Vita</p>
+        <p class="producto-detalles mb-1">1L</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($1.50 / L)</p>
+      </div>
+    </div>
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+      <img src="congelados/hamburguesa-juris.png" alt="hamburguesa-juris" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Hamburguesas de Res</h6>
+    <p class="producto-detalles mb-1">Santo Corte</p>
+    <p class="producto-detalles mb-1">4 unidades</p>
+    <p class="producto-precio mb-0">$3.60</p>
+    <p class="producto-subprecio">Listas para la parrilla</p>
+  </div>
+</div>
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+      
+       <div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFE2EC; width:180px; height:180px; font-size:3rem;">   
+        <img src="lacteos/tonifru.png" alt="Yogur Frutilla" class="img-fluid mb-2"> </div>
+        <h6 class="producto-nombre fw-bold mt-2 mb-1">Yogur Frutilla</h6>
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">1L</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($1.50 / L)</p>
+      </div>
+    </div>
+
+
+    <!-- Producto 4 -->
+  <!-- Escoba plástica -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" style="background:#FFF9D1; width:180px; height:180px; font-size:3rem;">
+            <img src="aseo/escoba.png" alt="Escoba" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+        <h6 class="producto-nombre fw-bold mt-2 mb-1">Escoba plástica</h6>
+        <p class="producto-detalles mb-1">Con mango largo</p>
+        <p class="producto-detalles mb-1">Colores variados</p>
+        <p class="producto-precio mb-0">$2.10</p>
+        <p class="producto-subprecio">Ideal para interiores</p>
+      </div>
+    </div>
+
+    <!-- Agrega más productos siguiendo la misma estructura -->
+     
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E0ECFF; width:180px; height:180px; font-size:3rem;">
+            <img src="congelados/salchicha-juris.png" alt="Salchicha vienesa" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Salchichas Vienesa</h6>
+    <p class="producto-detalles mb-1">La Europea</p>
+    <p class="producto-detalles mb-1">250g</p>
+    <p class="producto-precio mb-0">$1.80</p>
+    <p class="producto-subprecio">Suaves y sabrosas</p>
+  </div>
+</div>
+
+    <!-- Yogur Frutilla -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" 
+style="background:#D1FFD8; width:180px; height:180px; padding:0; font-size:3rem;">        
+    <img src="lacteos/yogurt-natural.png" alt="Queso fresco" class="img-fluid w-25 mb-2">
+</div>     
+   <h6 class="producto-nombre fw-bold mt-2 mb-1">Yogur Natural</h6>
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">1L</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($1.50 / L)</p>
+      </div>
+    </div>
+
+  <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/coca.png" alt="coca" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Coca-Cola Original</h6>
+    <p class="producto-detalles mb-1">Botella 1.5L</p>
+    <p class="producto-precio mb-0">$1.25</p>
+    <p class="producto-subprecio">Sabor clásico</p>
+  </div>
+</div>
+  
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" 
+    style="background:#f68c9c; width:180px; height:180px; font-size:3rem;">          
+    <img src="lacteos/gelatoni-frutilla.png" alt="Queso fresco" class="img-fluid w-75 mb-2">
+</div>     
+   <h6 class="producto-nombre fw-bold mt-2 mb-1">Gelatoni</h6>
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">1L</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($1.50 / L)</p>
+      </div>
+    </div>
+
+    <!-- Yogur con cereal -->
+  <!-- Powerade Mora Azul -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/power.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Powerade Mora Azul</h6>
+  <p class="producto-detalles mb-1">600ml</p>
+  <p class="producto-precio mb-0">$0.69</p>
+  <p class="producto-subprecio">Hidratación deportiva</p>
+</div>
+
+    <!-- Red Bull Original -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1ECFF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/redbull.png" alt="RedBull" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Red Bull Original</h6>
+  <p class="producto-detalles mb-1">250ml</p>
+  <p class="producto-precio mb-0">$1.80</p>
+  <p class="producto-subprecio">Energizante importado</p>
+</div>
+
+    <!-- Queso mozzarella -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" 
+style="background:#FFF3DB; width:180px; height:180px; font-size:3rem;">     
+       <img src="lacteos/mozzarella-kiosko.png" alt="Crema de leche" class="img-fluid  mb-2"></div>
+      <h6 class="producto-nombre fw-bold mt-2 mb-1">Queso mozzarella</h6>
+        <p class="producto-detalles mb-1">kiosko</p>
+        <p class="producto-detalles mb-1">250g</p>
+        <p class="producto-precio mb-0">$2.29</p>
+        <p class="producto-subprecio">($9.16 / kg)</p>
+      </div>
+    </div>
+
+    <!-- Queso crema -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+              <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto"
+ style="background:#f4b6b6; width:180px; height:180px; font-size:3rem;">   
+          <img src="lacteos/crema-toni.png" alt="Crema de leche" class="img-fluid w-125 mb-2"></div>
+        <h6 class="producto-nombre fw-bold mt-2 mb-1">Queso crema</h6>
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">250g</p>
+        <p class="producto-precio mb-0">$2.36</p>
+        <p class="producto-subprecio">($9.44 / kg)</p>
+      </div>
+    </div>
+
+   <!-- Ron San Miguel Añejo -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFE6D1; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/ron.png" aronlt="Ron" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Ron San Miguel Añejo</h6>
+  <p class="producto-detalles mb-1">750ml</p>
+  <p class="producto-precio mb-0">$6.90</p>
+  <p class="producto-subprecio">Ron ecuatoriano clásico</p>
+</div>
+
+    <!-- Queso cheddar lonja -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" 
+style="background:#FFE6D1; width:180px; height:180px; font-size:3rem;">
+          <img src="lacteos/cheddar-kiosko.png" alt="Crema de leche" class="img-fluid w-100 mb-2"></div>
+
+       <h6 class="producto-nombre fw-bold mt-2 mb-1">Queso cheddar </h6>
+        <p class="producto-detalles mb-1">Kioko</p>
+        <p class="producto-detalles mb-1">150g</p>
+        <p class="producto-precio mb-0">$2.61</p>
+        <p class="producto-subprecio">($17.40 / kg)</p>
+      </div>
+    </div>
+
+    <!-- Queso parmesano rallado -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+      
+          <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+          <img src="panaderia/pan-injerto.png" alt="Pan de piña" style="width:140px; height:auto; object-fit:contain;" class="img-fluid mb-0 w-100">
+
+          </div>
+
+        <h6 class="producto-nombre fw-bold mt-2 mb-1">Pan Injerto</h6>
+        <p class="producto-detalles mb-1">Artesanal</p>
+        <p class="producto-detalles mb-1">1 unidad</p>
+        <p class="producto-precio mb-0">$0.70</p>
+        <p class="producto-subprecio">Con aroma natural</p>
+      </div>
+    </div>
+
+    <!-- Mantequilla clásica -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="producto-card text-center h-100">
+        <!-- Imagen del producto aquí -->
+<div class="producto-icon rounded-circle d-flex align-items-center justify-content-center mx-auto" 
+style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">       
+    <img src="abarrotes/mantequilla.png" alt="mantequilla" style="width:100%; height:100%; object-fit:cover;"></div>
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Mantequilla clásica</h6>
+
+        <p class="producto-detalles mb-1">Toni</p>
+        <p class="producto-detalles mb-1">200g</p>
+        <p class="producto-precio mb-0">$1.50</p>
+        <p class="producto-subprecio">($7.50 / kg)</p>
+      </div>
+    </div>
+
+    <!-- Postre de leche -->
+  <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+  <div class="producto-card text-center h-100">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1ECFF; width:180px; height:180px; font-size:3rem;">
+          <img src="mascotas/dog-chow.png" alt="dog" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Purina Dog Chow</h6>
+    <p class="producto-detalles mb-1">Global Pets</p>
+    <p class="producto-detalles mb-1">Tamaño grande</p>
+    <p class="producto-precio mb-0">$45.34</p>
+    <p class="producto-subprecio">Saludable</p>
+  </div>
+</div>
+
+  </div>
+</div>
+
+
+
+  <!-- FOOTER cargado dinámicamente -->
+  <div id="footer-container"></div>
+  <script>
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Scripts necesarios -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Iniciar Swiper (si quieres que se mueva automáticamente cuando haya más de una imagen) -->
+  <script>
+    new Swiper('.mySwiper', {
+      loop: true,
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+    });
+  </script>
+
+
+<script>
+  document.getElementById("buscador-local").addEventListener("input", function () {
+    const filtro = this.value.toLowerCase();
+    const productos = document.querySelectorAll(".producto-card");
+
+    productos.forEach(producto => {
+      const texto = producto.innerText.toLowerCase();
+      const visible = texto.includes(filtro);
+      producto.parentElement.style.display = visible ? "block" : "none";
+    });
+  });
+</script>
+
+<script>
+  document.getElementById("buscador-global").addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      const texto = this.value.toLowerCase();
+
+      // Aquí puedes personalizar por palabra clave
+      if (texto.includes("queso") || texto.includes("leche") || texto.includes("yogur")) {
+        window.location.href = "lacteos.html?q=" + encodeURIComponent(texto);
+      } else if (texto.includes("pan") || texto.includes("guagua") || texto.includes("empanada")) {
+        window.location.href = "panaderia.html?q=" + encodeURIComponent(texto);
+      } else if (texto.includes("atun") || texto.includes("arroz") || texto.includes("fideo")) {
+        window.location.href = "abarrotes.html?q=" + encodeURIComponent(texto);
+      } else if (texto.includes("zhumir") || texto.includes("coca") || texto.includes("gatorade")) {
+        window.location.href = "bebidas.html?q=" + encodeURIComponent(texto);
+      } else {
+        alert("Producto no encontrado, intenta con otra palabra 😊");
+      }
+    }
+  });
+</script>
+
+
+
+</body>
+</html>

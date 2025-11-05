@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Somos - Víveres la Economía</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Botón flotante de WhatsApp -->
+<a href="https://wa.me/593998263944" class="whatsapp-button" target="_blank" title="Chatea con nosotros">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div id="navbar-container"></div>
+  <script>
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Título -->
+  <h1 class="text-center">Bebidas y Licores</h1>
+
+  <!-- Botón Volver -->
+  <div class="container mt-4 text-start">
+    <a href="productos.html" class="btn fw-bold text-orange">← Volver</a>
+  </div>
+
+  <!-- Buscador -->
+  <div class="container mt-3 text-center">
+    <input id="buscador-bebidas" type="search" class="form-control w-75 mx-auto" placeholder="Buscar en Bebidas..." />
+  </div>
+  
+
+  <!-- Contenedor de productos -->
+  <div class="container mt-4">
+    <div id="contenedor-productos" class="row justify-content-center">
+      <!-- Aquí van los productos envueltos en columnas -->
+      <!-- EJEMPLO DE PRODUCTO -->
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="producto-card text-center h-100 mb-4">
+          <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+            style="background:#FFF9D1; width:180px; height:180px; font-size:3rem;">
+            <img src="bebidas/pilsener.png" alt="Cerveza Pilsener" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 w-75"></div>
+          <h6 class="producto-nombre fw-bold mt-2 mb-1">Cerveza Pilsener</h6>
+          <p class="producto-detalles mb-1">Botella 1L</p>
+          <p class="producto-precio mb-0">$1.35</p>
+          <p class="producto-subprecio">Cerveza nacional</p>
+        </div>
+      </div>
+
+      <!-- ➕ Agrega todos los demás productos siguiendo esta estructura -->
+<!-- Zhumir Durazno -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+    <img src="bebidas/zhumir.png" alt="Zhumir" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Zhumir Durazno</h6>
+  <p class="producto-detalles mb-1">Licor suave 750ml</p>
+  <p class="producto-precio mb-0">$4.50</p>
+  <p class="producto-subprecio">Bebida alcohólica ecuatoriana</p>
+</div>
+
+<!-- Whisky Something Special -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E9D1FF; width:180px; height:180px; font-size:3rem;">
+    <img src="bebidas/something.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Whisky Something Special</h6>
+  <p class="producto-detalles mb-1">750ml</p>
+  <p class="producto-precio mb-0">$18.00</p>
+  <p class="producto-subprecio">Whisky escocés importado</p>
+</div>
+
+<!-- Energizante VIVE100 -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+  <img src="bebidas/vive100.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">VIVE100 Original</h6>
+  <p class="producto-detalles mb-1">300ml</p>
+  <p class="producto-precio mb-0">$0.49</p>
+  <p class="producto-subprecio">Energía instantánea</p>
+</div>
+
+<!-- Energizante Monster -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1FFD8; width:180px; height:180px; font-size:3rem;">   
+   <img src="bebidas/monster.png" alt="MOnster" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Monster Energy</h6>
+  <p class="producto-detalles mb-1">473ml</p>
+  <p class="producto-precio mb-0">$1.60</p>
+  <p class="producto-subprecio">Alta cafeína y taurina</p>
+</div>
+
+<!-- Gatorade Uva -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#E0ECFF; width:180px; height:180px; font-size:3rem;">
+    <img src="bebidas/getorade.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Gatorade Uva</h6>
+  <p class="producto-detalles mb-1">1L</p>
+  <p class="producto-precio mb-0">$1.10</p>
+  <p class="producto-subprecio">Hidratación deportiva</p>
+</div>
+
+<!-- Tropical Naranja -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+    <img src="bebidas/tropico.png" alt="Tropico" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Tropico</h6>
+  <p class="producto-detalles mb-1">1 L</p>
+  <p class="producto-precio mb-0">$7.00</p>
+  <p class="producto-subprecio">Aguardiente ecuatoriano</p>
+</div>
+
+<!-- Aguardiente Cristal -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#F9D1FF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/cristal.png" alt="Aguardiente cristal" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Aguardiente Cristal</h6>
+  <p class="producto-detalles mb-1">750ml</p>
+  <p class="producto-precio mb-0">$3.90</p>
+  <p class="producto-subprecio">Caña ecuatoriana fuerte</p>
+</div>
+ <!-- Ron San Miguel Añejo -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFE6D1; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/ron.png" aronlt="Ron" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Ron San Miguel Añejo</h6>
+  <p class="producto-detalles mb-1">750ml</p>
+  <p class="producto-precio mb-0">$6.90</p>
+  <p class="producto-subprecio">Ron ecuatoriano clásico</p>
+</div>
+
+<!-- Red Bull Original -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1ECFF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/redbull.png" alt="RedBull" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Red Bull Original</h6>
+  <p class="producto-detalles mb-1">250ml</p>
+  <p class="producto-precio mb-0">$1.80</p>
+  <p class="producto-subprecio">Energizante </p>
+</div>
+
+<!-- cifruts -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#F9D1FF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/cifrut.png" alt="cifrut" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Cifrut</h6>
+  <p class="producto-detalles mb-1">269ml</p>
+  <p class="producto-precio mb-0">$0.95</p>
+  <p class="producto-subprecio">Energía con sabor</p>
+</div>
+
+<!-- Powerade Mora Azul -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/power.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Powerade Mora Azul</h6>
+  <p class="producto-detalles mb-1">600ml</p>
+  <p class="producto-precio mb-0">$0.69</p>
+  <p class="producto-subprecio">Hidratación deportiva</p>
+</div>
+
+<!-- saviloe -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/saviloe.png" alt="Whisky" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">Saviloe</h6>
+  <p class="producto-detalles mb-1">Con savila</p>
+  <p class="producto-detalles mb-1">500ml</p>
+  <p class="producto-precio mb-0">$0.90</p>
+  <p class="producto-subprecio">Refresco tradicional</p>
+</div>
+
+<!-- 220 v -->
+<div class="producto-card text-center h-100 mb-4 col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center" style="background:#D1FFD8; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/220.png" alt="220" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+  <h6 class="producto-nombre fw-bold mt-2 mb-1">220V</h6>
+  <p class="producto-detalles mb-1">Botella 500ml</p>
+  <p class="producto-precio mb-0">$0.75</p>
+  <p class="producto-subprecio">Infusión de hierbas medicinales</p>
+</div>
+<!-- Coca-Cola Original -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#FFD1E6; width:180px; height:180px; font-size:3rem;">
+        <img src="bebidas/coca.png" alt="coca" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Coca-Cola Original</h6>
+    <p class="producto-detalles mb-1">Botella 1.5L</p>
+    <p class="producto-precio mb-0">$1.25</p>
+    <p class="producto-subprecio">Sabor clásico</p>
+  </div>
+</div>
+
+<!-- Big Cola Negra -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#D1F5FF; width:180px; height:180px; font-size:3rem;">
+          <img src="bebidas/big.png" alt="Big cola" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 w-125 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Big Cola Negra</h6>
+    <p class="producto-detalles mb-1">Botella 1.8L</p>
+    <p class="producto-precio mb-0">$0.92</p>
+    <p class="producto-subprecio">Gran tamaño, gran sabor</p>
+  </div>
+</div>
+
+<!-- Fioravanti Cola -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#FFF2D1; width:180px; height:180px; font-size:3rem;">
+          <img src="bebidas/fiora.png" alt="Fioravanti" style="width:180px; height: auto; object-fit:contain;" class="img-fluid mb-0 "></div>
+
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Fioravanti Cola</h6>
+    <p class="producto-detalles mb-1">Botella 2L</p>
+    <p class="producto-precio mb-0">$1.59</p>
+    <p class="producto-subprecio">Refresco ecuatoriano</p>
+  </div>
+</div>
+
+<!-- Tropical Cola -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 producto-col">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#E9D1FF; width:180px; height:180px;">
+      <img src="bebidas/tropical.png" alt="tropical" style="width:180px; height:auto; object-fit:contain;" class="img-fluid mb-0">
+    </div>
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Tropical Cola</h6>
+    <p class="producto-detalles mb-1">Botella 1.5L</p>
+    <p class="producto-precio mb-0">$1.10</p>
+    <p class="producto-subprecio">Sabor nacional</p>
+  </div>
+</div>
+
+<!-- Inca Kola Negra -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 producto-col">
+  <div class="producto-card text-center h-100 mb-4">
+    <div class="producto-icon rounded-circle mx-auto d-flex align-items-center justify-content-center"
+      style="background:#D1FFD8; width:180px; height:180px;">
+      <img src="bebidas/inca.png" alt="inca" style="width:180px; height:auto; object-fit:contain;" class="img-fluid mb-0">
+    </div>
+    <h6 class="producto-nombre fw-bold mt-2 mb-1">Inca Kola Negra</h6>
+    <p class="producto-detalles mb-1">Botella 1L</p>
+    <p class="producto-precio mb-0">$0.59</p>
+    <p class="producto-subprecio">Sabor intenso</p>
+  </div>
+</div>
+
+
+
+
+
+
+  </div>
+</div>
+
+
+
+
+
+
+  <!-- Paginación -->
+<div id="paginacion" class="text-center mt-4"></div>
+
+
+  <!-- FOOTER -->
+  <br />
+  <div id="footer-container"></div>
+  <script>
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>
+
+
+  <!-- Buscador funcional -->
+  <script>
+    document.getElementById('buscador-bebidas').addEventListener('input', function () {
+      const filtro = this.value.toLowerCase();
+      const productos = document.querySelectorAll('.producto-card');
+
+      productos.forEach(producto => {
+        const texto = producto.innerText.toLowerCase();
+        producto.parentElement.style.display = texto.includes(filtro) ? 'block' : 'none';
+      });
+    });
+  </script>
+
+  <!-- Paginación funcional -->
+<script>
+  const productos = document.querySelectorAll('.producto-card');
+  const productosPorPagina = 12;
+  const paginacion = document.getElementById('paginacion');
+
+  let paginaActual = 1;
+  const totalPaginas = Math.ceil(productos.length / productosPorPagina);
+
+  function mostrarPagina(pagina) {
+    productos.forEach((producto, index) => {
+      producto.style.display = (index >= (pagina - 1) * productosPorPagina && index < pagina * productosPorPagina) ? 'block' : 'none';
+    });
+  }
+
+  function generarBotones() {
+    paginacion.innerHTML = '';
+    for (let i = 1; i <= totalPaginas; i++) {
+      const btn = document.createElement('button');
+      btn.textContent = i;
+      btn.className = 'btn btn-sm btn-outline-dark mx-1';
+      btn.onclick = () => {
+        paginaActual = i;
+        mostrarPagina(paginaActual);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      paginacion.appendChild(btn);
+    }
+  }
+
+  mostrarPagina(paginaActual);
+  generarBotones();
+  
+</script>
+
+
+</body>
+</html>
